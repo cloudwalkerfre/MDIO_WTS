@@ -43,11 +43,10 @@
 |---|---|---|
 | `chat/wt/.mds/ui.md` | `https://esm.sh/@xyflow/react@12.8.2?...` | 版本已钉；仍属第三方远程代码 |
 | `genesis/wt/.mds/ui.md` | `https://esm.sh/antd@6?...`、`https://esm.sh/@ant-design/icons@6?...` | **只钉大版本** ⇒ esm.sh 解析到最新 6.x，无锁定、无 SRI，存在漂移/供应链风险 |
-| `genesis/wt/.mds/ui.md` | `http://127.0.0.1:8033/vdist2/antd-x3.js` | 本机开发服务器：分发必 404；且从 loopback 加载可执行 JS |
 | `genesis/wt/ui_app/teach/antd_impl_collage.md` | `https://esm.sh/dayjs@1.11.13` | 版本已钉 |
 
-分发版建议：`antd` / `@ant-design/icons` 钉到精确版本或自托管；移除 `ANT_X` 的
-localhost 依赖；远程模块如保留，考虑 SRI 或随包自托管。
+分发版建议：`antd` / `@ant-design/icons` 钉到精确版本或自托管；远程模块如保留，考虑
+SRI 或随包自托管。
 
 ## 3. 资产面安全（网关 `/ui-assets`）
 

@@ -4,7 +4,6 @@
 - HOME: .md::/ui_app/fe.md::FE.home._c
 - ANTD: http:https://esm.sh/antd@6?bundle&external=react,react-dom
 - ANTD_ICONS: http:https://esm.sh/@ant-design/icons@6?bundle&external=react,react-dom
-- ANT_X: http:http://127.0.0.1:8033/vdist2/antd-x3.js
 - PJL_LAB: .md::/ui_app/teach/pjl_lab_impl.md::PJL_LAB_IMPL.实现._c
 - RW_LAB: .md::/ui_app/teach/rw_lab_impl.md::RW_LAB_IMPL.实现._c
 - HOOK_LAB: .md::/ui_app/teach/hook_lab_impl.md::HOOK_LAB_IMPL.实现._c
